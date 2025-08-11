@@ -1,0 +1,22 @@
+<div {{ attributes }}>
+    {{ this.randomNumber  }}
+    <button
+        data-action="live#$render"
+    >Generate a new number!</button>
+
+    <button
+        data-action="live#emit"
+        data-live-event-param="testChanged"
+        data-live-value-param="test"
+    >
+        Change test
+    </button>
+
+    <button
+        data-action="live#emit"
+        data-live-event-param="test2Changed"
+        data-live-value-param="test"
+    >
+        Change test2
+    </button>
+</div>
