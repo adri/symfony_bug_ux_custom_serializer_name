@@ -13,7 +13,7 @@
         "symfony/dotenv": "7.3.*",
         "symfony/flex": "^2",
         "symfony/framework-bundle": "7.3.*",
-        "symfony/runtime": "7.3.*",
+        "symfony/runtime": "7.4.*",
         "symfony/serializer": "7.3.*",
         "symfony/stimulus-bundle": "^2.29",
         "symfony/twig-bundle": "7.3.*",
